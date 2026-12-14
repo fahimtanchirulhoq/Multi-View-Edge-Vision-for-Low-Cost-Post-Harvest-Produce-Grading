@@ -1,6 +1,5 @@
 # Multi-View Edge Vision for Low-Cost Post-Harvest Produce Grading
 
-> **Project Status:** Active Work-in-Progress (Software Prototype Implemented; Partial Sorting-Gate Structure Built; Closed-Loop Firmware, Database & Multi-Modal Sensing Planned)
 
 An edge-computing prototype investigating low-cost, automated post-harvest quality grading tailored for Bangladeshi smallholder agricultural supply chains. The system captures multiple views of a potato on a rotating stage, runs on-device ONNX classification on a Raspberry Pi 5, aggregates multi-angle predictions into A/B/C quality grades, and forwards sorting decisions to downstream actuation hardware.
 
