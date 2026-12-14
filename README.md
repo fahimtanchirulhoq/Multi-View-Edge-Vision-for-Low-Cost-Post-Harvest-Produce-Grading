@@ -111,7 +111,7 @@ Open `http://127.0.0.1:5000` in a browser. API health can be checked at `GET /ap
 
 This early-stage prototype is transitioning into an **Edge-AI hardware–software co-design** study tailored for Bangladeshi produce. Planned research questions center on domain shift in local produce datasets, multi-view aggregation trade-offs (`worst-case` vs. `softmax averaging` vs. `majority voting`), Raspberry Pi 5 latency/quantization and CPU contention, and deterministic RPi 5 ↔ ESP32 control with brownout-resilient power rails.
 
-See the full plan and areas where mentorship is sought in [docs/RESEARCH_ROADMAP.md](docs/RESEARCH_ROADMAP.md).
+See the full plan and areas where mentorship is sought in [docs/RESEARCH_ROADMAP.md](docx/RESEARCH_ROADMAP.md).
 
 ---
 
