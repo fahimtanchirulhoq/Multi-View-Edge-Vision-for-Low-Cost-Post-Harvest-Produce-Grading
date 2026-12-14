@@ -84,8 +84,8 @@ The active software stack runs a three-state inspection machine (`IDLE → INSPE
     └── dataset_guide.md     # Curated open-source dataset references
 ```
 
-- **Research Plan & Co-Design Roadmap:** [docs/RESEARCH_ROADMAP.md](docs/RESEARCH_ROADMAP.md)
-- **Dataset References & Size-Calibration Notes:** [docs/dataset_guide.md](docs/dataset_guide.md)
+- **Research Plan & Co-Design Roadmap:** [docs/RESEARCH_ROADMAP.md](docx/RESEARCH_ROADMAP.md)
+- **Dataset References & Size-Calibration Notes:** [docs/dataset_guide.md](docx/dataset_guide.md)
 - **ONNX Model Spec & Export Guide:** [models/README.md](models/README.md)
 
 *Note: Trained model weights (`models/potato_yolov8n_cls.onnx`) are not stored in this repository. When the file is absent, `inference_engine.py` automatically runs in **simulation mode** with randomized predictions.*
