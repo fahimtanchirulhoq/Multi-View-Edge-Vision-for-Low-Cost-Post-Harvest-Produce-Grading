@@ -22,9 +22,9 @@ Post-harvest quality grading remains one of the least digitized stages in Bangla
 
 - **Demo Video & Prototype Media (Google Drive):** [Open Media Folder](https://drive.google.com/drive/folders/1VnridtAoVBwXeTlJYouSGTBzxEN9UByi?usp=drive_link)
 
-| Prototype Overview | Scanning Stage & Camera | Sorting Gate Structure (WIP) |
-| :---: | :---: | :---: |
-| ![Overview](assets/prototype_overview.jpeg) | ![Chamber](assets/scanning_chamber.jpeg) | ![Sorting Gate WIP](assets/sorting_gate_wip.jpg) | ![Web Dashboard  WIP](assets/WebDashed.jpeg) |
+| Prototype Overview | Scanning Stage & Camera | Sorting Gate Structure (WIP) | Web Dashboard  (WIP) |
+| :---: | :---: | :---: | :---: |
+| ![Overview](assets/prototype_overview.jpeg) | ![Chamber](assets/scanning_chamber.jpeg) | ![Sorting Gate WIP](assets/sorting_gate_wip.jpeg) | ![Web Dashboard  WIP](assets/WebDashed.jpeg) |
 
 ---
 
