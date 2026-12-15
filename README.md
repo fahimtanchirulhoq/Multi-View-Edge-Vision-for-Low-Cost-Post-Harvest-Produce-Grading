@@ -24,7 +24,7 @@ Post-harvest quality grading remains one of the least digitized stages in Bangla
 
 | Prototype Overview | Scanning Stage & Camera | Sorting Gate Structure (WIP) |
 | :---: | :---: | :---: |
-| ![Overview](assets/prototype_overview.jpg) | ![Chamber](assets/scanning_chamber.jpg) | ![Sorting Gate WIP](assets/sorting_gate_wip.jpg) |
+| ![Overview](assets/prototype_overview.jpeg) | ![Chamber](assets/scanning_chamber.jpeg) | ![Sorting Gate WIP](assets/sorting_gate_wip.jpg) | | ![Web Dashboard  WIP](assets/WebDashboard.jpeg) |
 
 ---
 
